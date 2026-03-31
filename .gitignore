@@ -1,0 +1,14 @@
+# Local build artifacts
+build/
+DerivedData/
+
+# Xcode user-specific data (contains local machine/user settings)
+*.xcuserstate
+**/xcuserdata/
+
+# Per-user workspace state
+*.xccheckout
+*.xcscmblueprint
+
+# macOS metadata
+.DS_Store
