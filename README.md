@@ -26,6 +26,7 @@ Prompting LLMs to do things all the time is a pain - intelligence should feel in
 2. From the project root, run:
 
 ```bash
+chmod +x run.sh
 ./run.sh
 ```
 
